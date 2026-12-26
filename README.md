@@ -1,4 +1,4 @@
-# PixelMint
+# PixelMint — Free Online Photo Editor & Image Tools (No Uploads)
 
 Free online photo editor — "Photoshop-lite" that runs entirely in the visitor's
 browser. Crop, rotate, flip, resize, live adjustments (brightness, contrast,
@@ -53,3 +53,17 @@ See `.env.example`:
 
 - `NEXT_PUBLIC_ADSENSE_CLIENT` — AdSense publisher ID (`ca-pub-…`)
 - `NEXT_PUBLIC_GSC_VERIFICATION` — Google Search Console verification token
+
+## More free tools (Mint family)
+
+- [ToolMint](https://toolmint-tools.vercel.app) — [GitHub](https://github.com/UchihaMadara350/toolmint)
+- [PDFMint](https://pdfmint-tools.vercel.app) — [GitHub](https://github.com/UchihaMadara350/pdfmint)
+- [ClipMint](https://clipmint-tools.vercel.app) — [GitHub](https://github.com/UchihaMadara350/clipmint)
+
+## Author
+
+Built by [Rishi Bapna](https://my-portfolio-nine-eta-65.vercel.app).
+
+---
+
+⭐ **Star this repo if it helped you** — it helps others find free, private, no-signup tools.
