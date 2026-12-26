@@ -52,6 +52,9 @@ export default function SiteFooter() {
             <Link href="/contact" className="text-slate-600 hover:text-slate-900 hover:underline">
               Contact
             </Link>
+            <a href="https://github.com/UchihaMadara350/pixelmint" target="_blank" rel="noopener noreferrer" className="font-medium text-slate-600 hover:text-slate-900 hover:underline">
+              ⭐ Star on GitHub
+            </a>
           </nav>
         </div>
         <div className="mt-8 flex flex-col gap-2 border-t border-slate-200 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
