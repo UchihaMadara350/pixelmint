@@ -1,5 +1,7 @@
 # PixelMint — Free Online Photo Editor & Image Tools (No Uploads)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Free online photo editor — "Photoshop-lite" that runs entirely in the visitor's
 browser. Crop, rotate, flip, resize, live adjustments (brightness, contrast,
 saturation, grayscale, sepia, blur, hue-rotate), one-tap filter presets, draggable
@@ -67,3 +69,7 @@ Built by [Rishi Bapna](https://my-portfolio-nine-eta-65.vercel.app).
 ---
 
 ⭐ **Star this repo if it helped you** — it helps others find free, private, no-signup tools.
+
+## License
+
+MIT © 2026 Rishi Bapna — see [LICENSE](LICENSE).
